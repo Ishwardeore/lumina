@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# Environment and local secrets
+.env
+.env.*
+!.env.example
+
+# Build and release output
+dist/
+build/
+release/
+coverage/
+
+# Runtime data
+logs/
+uploads/
+*.log
+*.sqlite
+*.db
+
+# Tooling and OS files
+.cache/
+.npm/
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
